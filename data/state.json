@@ -860,36 +860,56 @@
         "record_timezone": "Asia/Seoul",
         "record_date": "2026-12-15"
       }
+    },
+    {
+      "record_id": "live-sk-hynix-close-price-2026-12-16",
+      "signal_id": "sk-hynix-close-price",
+      "record_date": "2026-12-16",
+      "normalized_value": 1155000,
+      "unit": "원",
+      "first_fetched_at": "2026-12-16T02:48:54.602Z",
+      "last_fetched_at": "2026-12-16T02:48:54.602Z",
+      "reading": {
+        "signal_id": "sk-hynix-close-price",
+        "normalized_value": 1155000,
+        "unit": "원",
+        "source_name": "한국거래소 KRX / 네이버페이 증권",
+        "source_url": "https://m.stock.naver.com/api/stock/000660/integration",
+        "source_time": "2026-12-15T15:30:00+09:00",
+        "fetched_at": "2026-12-16T02:48:54.602Z",
+        "record_timezone": "Asia/Seoul",
+        "record_date": "2026-12-16"
+      }
     }
   ],
   "current_reading": {
     "signal_id": "sk-hynix-close-price",
-    "normalized_value": 1191000,
+    "normalized_value": 1155000,
     "unit": "원",
     "source_name": "한국거래소 KRX / 네이버페이 증권",
     "source_url": "https://m.stock.naver.com/api/stock/000660/integration",
-    "source_time": "2026-12-14T15:30:00+09:00",
-    "fetched_at": "2026-12-15T03:13:29.758Z",
+    "source_time": "2026-12-15T15:30:00+09:00",
+    "fetched_at": "2026-12-16T02:48:54.602Z",
     "record_timezone": "Asia/Seoul",
-    "record_date": "2026-12-15"
+    "record_date": "2026-12-16"
   },
   "status": {
     "freshness": "fresh",
     "error_code": "none"
   },
-  "last_delta": 26000,
+  "last_delta": 36000,
   "last_comparison": {
     "state": "comparable",
-    "direction": "increase",
-    "magnitude": 26000,
+    "direction": "decrease",
+    "magnitude": 36000,
     "unit": "원",
-    "previous_value": 1165000,
-    "diff": 26000
+    "previous_value": 1191000,
+    "diff": -36000
   },
   "raw_response": {
     "stockName": "SK하이닉스",
     "itemCode": "000660",
-    "lastClosePrice": "1,191,000",
-    "latestBizdate": "20261214"
+    "lastClosePrice": "1,155,000",
+    "latestBizdate": "20261215"
   }
 }
