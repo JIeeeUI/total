@@ -885,18 +885,18 @@
       "record_id": "live-sk-hynix-close-price-2026-12-17",
       "signal_id": "sk-hynix-close-price",
       "record_date": "2026-12-17",
-      "normalized_value": 1155000,
+      "normalized_value": 1176000,
       "unit": "원",
       "first_fetched_at": "2026-12-16T17:47:16.361Z",
-      "last_fetched_at": "2026-12-16T17:47:16.361Z",
+      "last_fetched_at": "2026-12-17T13:58:51.743Z",
       "reading": {
         "signal_id": "sk-hynix-close-price",
-        "normalized_value": 1155000,
+        "normalized_value": 1176000,
         "unit": "원",
         "source_name": "한국거래소 KRX / 네이버페이 증권",
         "source_url": "https://m.stock.naver.com/api/stock/000660/integration",
-        "source_time": "2026-12-16T15:30:00+09:00",
-        "fetched_at": "2026-12-16T17:47:16.361Z",
+        "source_time": "2026-12-17T15:30:00+09:00",
+        "fetched_at": "2026-12-17T13:58:51.743Z",
         "record_timezone": "Asia/Seoul",
         "record_date": "2026-12-17"
       }
@@ -904,12 +904,12 @@
   ],
   "current_reading": {
     "signal_id": "sk-hynix-close-price",
-    "normalized_value": 1155000,
+    "normalized_value": 1176000,
     "unit": "원",
     "source_name": "한국거래소 KRX / 네이버페이 증권",
     "source_url": "https://m.stock.naver.com/api/stock/000660/integration",
-    "source_time": "2026-12-16T15:30:00+09:00",
-    "fetched_at": "2026-12-16T17:47:16.361Z",
+    "source_time": "2026-12-17T15:30:00+09:00",
+    "fetched_at": "2026-12-17T13:58:51.743Z",
     "record_timezone": "Asia/Seoul",
     "record_date": "2026-12-17"
   },
@@ -917,19 +917,19 @@
     "freshness": "fresh",
     "error_code": "none"
   },
-  "last_delta": 0,
+  "last_delta": 21000,
   "last_comparison": {
     "state": "comparable",
-    "direction": "unchanged",
-    "magnitude": 0,
+    "direction": "increase",
+    "magnitude": 21000,
     "unit": "원",
     "previous_value": 1155000,
-    "diff": 0
+    "diff": 21000
   },
   "raw_response": {
     "stockName": "SK하이닉스",
     "itemCode": "000660",
-    "lastClosePrice": "1,155,000",
-    "latestBizdate": "20261216"
+    "lastClosePrice": "1,176,000",
+    "latestBizdate": "20261217"
   }
 }
