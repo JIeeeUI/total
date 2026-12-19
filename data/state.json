@@ -920,6 +920,26 @@
         "record_timezone": "Asia/Seoul",
         "record_date": "2026-12-18"
       }
+    },
+    {
+      "record_id": "live-sk-hynix-close-price-2026-12-19",
+      "signal_id": "sk-hynix-close-price",
+      "record_date": "2026-12-19",
+      "normalized_value": 1224000,
+      "unit": "원",
+      "first_fetched_at": "2026-12-19T12:57:18.668Z",
+      "last_fetched_at": "2026-12-19T12:57:18.668Z",
+      "reading": {
+        "signal_id": "sk-hynix-close-price",
+        "normalized_value": 1224000,
+        "unit": "원",
+        "source_name": "한국거래소 KRX / 네이버페이 증권",
+        "source_url": "https://m.stock.naver.com/api/stock/000660/integration",
+        "source_time": "2026-12-18T15:30:00+09:00",
+        "fetched_at": "2026-12-19T12:57:18.668Z",
+        "record_timezone": "Asia/Seoul",
+        "record_date": "2026-12-19"
+      }
     }
   ],
   "current_reading": {
@@ -929,22 +949,22 @@
     "source_name": "한국거래소 KRX / 네이버페이 증권",
     "source_url": "https://m.stock.naver.com/api/stock/000660/integration",
     "source_time": "2026-12-18T15:30:00+09:00",
-    "fetched_at": "2026-12-18T13:39:28.992Z",
+    "fetched_at": "2026-12-19T12:57:18.668Z",
     "record_timezone": "Asia/Seoul",
-    "record_date": "2026-12-18"
+    "record_date": "2026-12-19"
   },
   "status": {
     "freshness": "fresh",
     "error_code": "none"
   },
-  "last_delta": 48000,
+  "last_delta": 0,
   "last_comparison": {
     "state": "comparable",
-    "direction": "increase",
-    "magnitude": 48000,
+    "direction": "unchanged",
+    "magnitude": 0,
     "unit": "원",
-    "previous_value": 1176000,
-    "diff": 48000
+    "previous_value": 1224000,
+    "diff": 0
   },
   "raw_response": {
     "stockName": "SK하이닉스",
