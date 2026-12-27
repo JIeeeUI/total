@@ -1060,6 +1060,26 @@
         "record_timezone": "Asia/Seoul",
         "record_date": "2026-12-26"
       }
+    },
+    {
+      "record_id": "live-sk-hynix-close-price-2026-12-27",
+      "signal_id": "sk-hynix-close-price",
+      "record_date": "2026-12-27",
+      "normalized_value": 1177000,
+      "unit": "원",
+      "first_fetched_at": "2026-12-27T14:15:00.894Z",
+      "last_fetched_at": "2026-12-27T14:15:00.894Z",
+      "reading": {
+        "signal_id": "sk-hynix-close-price",
+        "normalized_value": 1177000,
+        "unit": "원",
+        "source_name": "한국거래소 KRX / 네이버페이 증권",
+        "source_url": "https://m.stock.naver.com/api/stock/000660/integration",
+        "source_time": "2026-12-24T15:30:00+09:00",
+        "fetched_at": "2026-12-27T14:15:00.894Z",
+        "record_timezone": "Asia/Seoul",
+        "record_date": "2026-12-27"
+      }
     }
   ],
   "current_reading": {
@@ -1069,9 +1089,9 @@
     "source_name": "한국거래소 KRX / 네이버페이 증권",
     "source_url": "https://m.stock.naver.com/api/stock/000660/integration",
     "source_time": "2026-12-24T15:30:00+09:00",
-    "fetched_at": "2026-12-26T13:57:56.172Z",
+    "fetched_at": "2026-12-27T14:15:00.894Z",
     "record_timezone": "Asia/Seoul",
-    "record_date": "2026-12-26"
+    "record_date": "2026-12-27"
   },
   "status": {
     "freshness": "fresh",
